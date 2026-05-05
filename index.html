@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traviel - Travel Assistant</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef6fb;
+    }
+
+    header {
+      background: #008cba;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      color: #333;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #008cba;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    df-messenger {
+      --df-messenger-bot-message: #008cba;
+      --df-messenger-button-titlebar-color: #008cba;
+      --df-messenger-chat-background-color: #ffffff;
+      --df-messenger-user-message: #d6f0ff;
+    }
+  </style>
+
+  <!-- Dialogflow Messenger -->
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+</head>
+
+<body>
+
+  <header>
+    ✈️ Traviel - Your Travel Assistant
+  </header>
+
+  <section class="hero">
+    <h1>Explore the World 🌎</h1>
+    <p>Ask our chatbot about destinations, flights, hotels, and travel tips.</p>
+    <a href="#" class="btn">Start Chatting ↓</a>
+  </section>
+
+  <!-- Your Chatbot -->
+  <df-messenger
+    intent="WELCOME"
+    chat-title="Traviel"
+    agent-id="ad3ed993-95be-4caa-8841-ccc8407bcafe"
+    language-code="en">
+  </df-messenger>
+
+</body>
+</html>
